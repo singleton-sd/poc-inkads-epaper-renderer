@@ -1,5 +1,7 @@
 # Changelog
 
+## [1.4.4](https://github.com/singleton-sd/poc-inkads-epaper-renderer/compare/1.4.3...1.4.4) (2026-12-28)
+
 ## [1.4.3](https://github.com/singleton-sd/poc-inkads-epaper-renderer/compare/1.4.2...1.4.3) (2026-12-20)
 
 ## [1.4.2](https://github.com/singleton-sd/poc-inkads-epaper-renderer/compare/1.4.1...1.4.2) (2026-11-23)
